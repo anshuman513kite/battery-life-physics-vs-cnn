@@ -1,0 +1,12 @@
+{
+ "note": "Cells excluded from v0.1 by a recorded decision of Ansh. Cycle-level exclusions are never listed here: they are made by the one-cycle checks R, B and E in projecte/validity.py.",
+ "excluded": {
+  "MATR_b2c40": {
+   "decision": "D4",
+   "date": "2026-11-11",
+   "criterion": "(b), fixed before the Step 4B audit: kept only if its valid cycles look like those of the other 42 batch 2 cells",
+   "reason": "186 of 498 kept cycles invalid under R + B(0.02); its valid cycles rank 43 of 43 on every backward-movement measure (90th percentile 0.0088 Ah against at most 0.0004 Ah in any other batch 2 cell); cause in the raw readings: a flickering voltage reading (sensor fault, not ageing)",
+   "disclosed": true
+  }
+ }
+}

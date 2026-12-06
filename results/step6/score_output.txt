@@ -1,0 +1,19 @@
+== 1. Integrity check (before any score) ==
+{"n_net_runs": 65, "n_best_pt": 65, "n_net_pred_files": 65, "n_baseline_fits": 240, "n_baseline_pred_files": 240}
+network runs: early stopping 64, hit the 100-epoch cap 1 (runs with epochs == 100: 1)
+prediction files checked: 305; failures: 0
+integrity check PASSED
+flag subset sizes (whole data): {"cap_off_neighbours": 803, "interruption_sign": 826, "valid_at_B0005": 50977, "b1c0_suspect": 406, "b1c0_other": 1112, "b1c0_all": 1518} | plan: {"cap_off_neighbours": 803, "interruption_sign": 826, "valid_at_B0005": 50977, "b1c0_suspect": 406, "b1c0_other": 1112, "b1c0_all": 1518} | equal: True
+label_on_dip cells in batch 2: 9
+== 2. Scores ==
+wrote results/step6/table1_honest.csv (5 rows)
+wrote results/step6/table2_easy.csv (4 rows)
+wrote results/step6/table3_cross_batch.csv (8 rows)
+wrote results/step6/table4_pairwise.csv (21 rows)
+wrote results/step6/table5_leak.csv (4 rows)
+wrote results/step6/table6_batch_shortcut.csv (8 rows)
+wrote results/step6/table7_side_check.csv (12 rows)
+wrote results/step6/flag_tables_F1_F5.csv (98 rows)
+wrote results/step6/flag_pairwise.csv (242 rows)
+wrote results/step6/tableU_uncertainty.csv (2 rows)
+wrote results/step6/results.md

@@ -1,0 +1,3 @@
+exam,model,model_name,n_windows,mean_of_window_sd_cycles,spearman_sd_vs_abs_error_of_5seed_mean,spearman_p_value
+honest,M4,CNN,51714,40.76836933945173,0.6252296768591608,0.0
+honest,M5,CNN without physics numbers,51714,44.52600732783586,0.6512381018870873,0.0

@@ -1,0 +1,84 @@
+cell,label,cycles_in_record,label_cycle,capacity_at_label_Ah,median_of_4_before_Ah,difference_Ah,dip_more_than_0.005
+MATR_b1c0,1858,1849,label beyond the record,,,,
+MATR_b1c1,2154,2158,in record,0.88127,0.88162,-0.00034,False
+MATR_b1c2,2237,2235,label beyond the record,,,,
+MATR_b1c3,1431,1432,in record,0.88043,0.88125,-0.00082,False
+MATR_b1c4,1705,1707,in record,0.88075,0.8816,-0.00084,False
+MATR_b1c5,1071,1072,in record,0.88118,0.88364,-0.00246,False
+MATR_b1c6,633,634,in record,0.8815,0.8854,-0.0039,False
+MATR_b1c7,869,868,label beyond the record,,,,
+MATR_b1c9,1052,1052,in record,0.88093,0.8837,-0.00277,False
+MATR_b1c11,786,786,in record,0.88054,0.88317,-0.00263,False
+MATR_b1c14,877,878,in record,0.88092,0.88314,-0.00222,False
+MATR_b1c15,719,717,label beyond the record,,,,
+MATR_b1c16,860,860,in record,0.88097,0.88381,-0.00284,False
+MATR_b1c17,858,855,label beyond the record,,,,
+MATR_b1c18,687,688,in record,0.8823,0.88253,-0.00023,False
+MATR_b1c19,786,786,in record,0.88094,0.88337,-0.00243,False
+MATR_b1c20,533,532,label beyond the record,,,,
+MATR_b1c21,557,557,in record,0.88017,0.88456,-0.0044,False
+MATR_b1c23,1012,1012,in record,0.88066,0.88338,-0.00271,False
+MATR_b1c24,1015,1015,in record,0.88047,0.88282,-0.00235,False
+MATR_b1c25,852,852,in record,0.8802,0.88277,-0.00257,False
+MATR_b1c26,868,868,in record,0.88105,0.88367,-0.00262,False
+MATR_b1c27,841,840,label beyond the record,,,,
+MATR_b1c28,858,858,in record,0.88058,0.88202,-0.00144,False
+MATR_b1c29,915,915,in record,0.88035,0.88263,-0.00228,False
+MATR_b1c30,707,707,in record,0.88054,0.88383,-0.00329,False
+MATR_b1c31,875,874,label beyond the record,,,,
+MATR_b1c32,729,729,in record,0.88081,0.88249,-0.00169,False
+MATR_b1c33,754,755,in record,0.88055,0.88285,-0.0023,False
+MATR_b1c34,742,740,label beyond the record,,,,
+MATR_b1c35,701,701,in record,0.88024,0.88332,-0.00308,False
+MATR_b1c36,704,702,label beyond the record,,,,
+MATR_b1c37,648,646,label beyond the record,,,,
+MATR_b1c38,614,615,in record,0.88268,0.88341,-0.00072,False
+MATR_b1c39,622,623,in record,0.88099,0.88448,-0.00349,False
+MATR_b1c40,964,964,in record,0.88061,0.88295,-0.00234,False
+MATR_b1c41,1049,1049,in record,0.88106,0.88401,-0.00295,False
+MATR_b1c42,700,700,in record,0.88035,0.88269,-0.00234,False
+MATR_b1c43,649,649,in record,0.88044,0.88354,-0.0031,False
+MATR_b1c44,614,614,in record,0.88048,0.88312,-0.00263,False
+MATR_b1c45,597,597,in record,0.88104,0.88374,-0.0027,False
+MATR_b2c0,299,325,in record,0.87948,0.883,-0.00352,False
+MATR_b2c1,147,169,in record,0.87843,0.8832,-0.00477,False
+MATR_b2c2,437,463,in record,0.87934,0.88483,-0.00549,True
+MATR_b2c3,334,360,in record,0.87948,0.88233,-0.00285,False
+MATR_b2c4,443,470,in record,0.87853,0.8831,-0.00456,False
+MATR_b2c5,479,506,in record,0.87903,0.88337,-0.00433,False
+MATR_b2c6,510,544,in record,0.87987,0.88199,-0.00211,False
+MATR_b2c10,560,595,in record,0.87977,0.8827,-0.00294,False
+MATR_b2c11,476,504,in record,0.87903,0.88368,-0.00464,False
+MATR_b2c12,456,489,in record,0.87974,0.88317,-0.00343,False
+MATR_b2c13,482,519,in record,0.8797,0.88274,-0.00304,False
+MATR_b2c14,484,508,in record,0.87847,0.88377,-0.00531,True
+MATR_b2c17,493,524,in record,0.87887,0.88247,-0.0036,False
+MATR_b2c18,486,522,in record,0.87915,0.88181,-0.00265,False
+MATR_b2c19,460,488,in record,0.87959,0.88408,-0.00449,False
+MATR_b2c20,501,530,in record,0.87856,0.8829,-0.00434,False
+MATR_b2c21,488,519,in record,0.87944,0.88316,-0.00372,False
+MATR_b2c22,512,539,in record,0.87898,0.88306,-0.00408,False
+MATR_b2c23,526,561,in record,0.87931,0.88239,-0.00307,False
+MATR_b2c24,494,523,in record,0.87984,0.88364,-0.00379,False
+MATR_b2c25,460,486,in record,0.87936,0.88342,-0.00405,False
+MATR_b2c26,470,497,in record,0.87944,0.88375,-0.00431,False
+MATR_b2c27,467,494,in record,0.87937,0.88403,-0.00466,False
+MATR_b2c28,508,540,in record,0.87951,0.8863,-0.00679,True
+MATR_b2c29,497,521,in record,0.87918,0.88223,-0.00305,False
+MATR_b2c30,480,506,in record,0.87966,0.88425,-0.0046,False
+MATR_b2c31,491,518,in record,0.87988,0.88426,-0.00438,False
+MATR_b2c32,518,543,in record,0.87849,0.88241,-0.00392,False
+MATR_b2c33,519,545,in record,0.87966,0.8841,-0.00444,False
+MATR_b2c34,498,525,in record,0.87993,0.88345,-0.00352,False
+MATR_b2c35,462,485,in record,0.87941,0.88391,-0.0045,False
+MATR_b2c36,534,559,in record,0.87799,0.88259,-0.00461,False
+MATR_b2c37,477,501,in record,0.87982,0.88591,-0.00609,True
+MATR_b2c38,464,486,in record,0.87795,0.88331,-0.00536,True
+MATR_b2c39,458,479,in record,0.87784,0.88375,-0.00592,True
+MATR_b2c41,428,451,in record,0.87965,0.88487,-0.00523,True
+MATR_b2c42,465,491,in record,0.87824,0.88266,-0.00442,False
+MATR_b2c43,461,486,in record,0.8784,0.8833,-0.00491,False
+MATR_b2c44,455,477,in record,0.87969,0.88468,-0.00499,False
+MATR_b2c45,486,513,in record,0.8742,0.88338,-0.00919,True
+MATR_b2c46,428,448,in record,0.87789,0.88837,-0.01048,True
+MATR_b2c47,712,744,in record,0.87877,0.88168,-0.00291,False

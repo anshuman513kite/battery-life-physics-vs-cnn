@@ -1,0 +1,16 @@
+# Private files: never on a public branch
+STUDY_GUIDE.md
+NOTES.md
+PROMPTS.md
+INTERVIEW_PREP.md
+
+# Data (never committed)
+data/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+runs/

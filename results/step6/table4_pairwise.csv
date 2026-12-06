@@ -1,0 +1,22 @@
+exam,subset,pair,model_a,model_b,mean_d_cycles,sd_d_cycles,seeds_lower,verdict
+honest,all,M4-M3,M4,M3,-30.909445768669674,7.764004760438333,"M4 lower 5/5, M3 lower 0/5",clear advantage for M4
+honest,all,M4-M2,M4,M2,-88.69907368374102,7.337943458817977,"M4 lower 5/5, M2 lower 0/5",clear advantage for M4
+honest,all,M4-M1,M4,M1,-210.13972520850683,10.21253571230481,"M4 lower 5/5, M1 lower 0/5",clear advantage for M4
+honest,all,M3-M2,M3,M2,-57.78962791507136,5.295268631246418,"M3 lower 5/5, M2 lower 0/5",clear advantage for M3
+honest,all,M2-M1,M2,M1,-121.44065152476583,5.131734862071009,"M2 lower 5/5, M1 lower 0/5",clear advantage for M2
+honest,all,M4-M5,M4,M5,-3.9191942971200064,4.9541845387312975,"M4 lower 5/5, M5 lower 0/5",no clear difference
+easy,all,M4-M3,M4,M3,1.5614811289682073,1.7894514112464193,"M4 lower 1/5, M3 lower 4/5",no clear difference
+easy,all,M4-M2,M4,M2,-63.27044910403962,2.1313196447173315,"M4 lower 5/5, M2 lower 0/5",clear advantage for M4
+easy,all,M4-M1,M4,M1,-242.2723981063492,2.4005189911580547,"M4 lower 5/5, M1 lower 0/5",clear advantage for M4
+easy,all,M3-M2,M3,M2,-64.83193023300782,0.39648088990229563,"M3 lower 5/5, M2 lower 0/5",clear advantage for M3
+easy,all,M2-M1,M2,M1,-179.00194900230957,2.1629135160762427,"M2 lower 5/5, M1 lower 0/5",clear advantage for M2
+cross_b1tob2,all,M4-M3,M4,M3,-41.78409838708983,10.806128276951044,"M4 lower 5/5, M3 lower 0/5",clear advantage for M4
+cross_b1tob2,all,M4-M2,M4,M2,-87.35696371460075,16.06640631143643,"M4 lower 5/5, M2 lower 0/5",clear advantage for M4
+cross_b1tob2,all,M4-M1,M4,M1,-255.5415628601197,28.341657491426535,"M4 lower 5/5, M1 lower 0/5",clear advantage for M4
+cross_b1tob2,all,M3-M2,M3,M2,-45.57286532751092,7.287444881274282,"M3 lower 5/5, M2 lower 0/5",clear advantage for M3
+cross_b1tob2,all,M2-M1,M2,M1,-168.18459914551892,13.713541700192389,"M2 lower 5/5, M1 lower 0/5",clear advantage for M2
+cross_b2tob1,all,M4-M3,M4,M3,-1.4675657427299313,5.820796210356466,"M4 lower 3/5, M3 lower 2/5",no clear difference
+cross_b2tob1,all,M4-M2,M4,M2,-8.22908673638928,7.10423632854483,"M4 lower 4/5, M2 lower 1/5",clear advantage for M4
+cross_b2tob1,all,M4-M1,M4,M1,-103.45082395984619,6.2212258049142175,"M4 lower 5/5, M1 lower 0/5",clear advantage for M4
+cross_b2tob1,all,M3-M2,M3,M2,-6.7615209936593486,2.554478851341183,"M3 lower 5/5, M2 lower 0/5",clear advantage for M3
+cross_b2tob1,all,M2-M1,M2,M1,-95.2217372234569,2.468603481363131,"M2 lower 5/5, M1 lower 0/5",clear advantage for M2
